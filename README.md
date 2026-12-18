@@ -1,4 +1,3 @@
-# career-copilot-ai
 
 
 # Career Copilot AI
